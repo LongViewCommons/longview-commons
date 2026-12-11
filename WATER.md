@@ -254,6 +254,9 @@ of an open commons.
 
 ---
 
+*Put it into practice:* the [Household Independence Templates](TEMPLATES.md)
+include a fill-in **water storage & rotation log** for this guide.
+
 ## License and how to improve this
 
 This guide is licensed under the

@@ -248,6 +248,9 @@ worked in a thousand neighborhoods and should be tested against yours.
 
 ---
 
+*Put it into practice:* the [Household Independence Templates](TEMPLATES.md)
+include a **household skills inventory** for this guide.
+
 ## License and how to improve this
 
 This guide is licensed under the
