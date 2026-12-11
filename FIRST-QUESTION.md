@@ -77,11 +77,13 @@ Unless you clearly give permission, we will treat your response as private and w
 
 ## What Happens Next
 
-Responses will help shape the first Longview Commons public resource:
+The first Longview Commons public resource — **The Practical Independence
+Assessment** — is now live. Your responses help us improve it and shape what we
+build next.
 
-> **The Practical Independence Assessment**
-
-The assessment will help individuals and families identify important dependencies, understand the risks involved, and choose realistic first steps toward greater control and resilience.
+The assessment helps individuals and families identify important dependencies,
+understand the risks involved, and choose realistic first steps toward greater
+control and resilience.
 
 ## A Final Thought
 

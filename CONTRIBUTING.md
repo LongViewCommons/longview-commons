@@ -64,16 +64,19 @@ Software you contribute will be discussed individually, because code requires a 
 
 Small corrections, suggestions, issue reports, and links to existing resources are welcome.
 
-## Current Priorities
+## Where the Work Stands
 
-Our present priorities are:
+The first phase is complete: the Practical Independence Assessment is live, the
+first practical guides (water, food, repair, energy, community) are written, the
+catalog of verified open tools is assembled, and printable household templates
+turn them into a plan.
 
-1. Listen to individuals and families
-2. Identify common fragile dependencies
-3. Find existing solutions worth documenting
-4. Design the Practical Independence Assessment
-5. Create useful public resources
-6. Find trustworthy contributors who share the mission
+What we need now is the part only a community can do:
+
+1. Listen to real households — what is missing, what is unclear, what would actually help
+2. Keep the guides current as science, rates, and local conditions change
+3. Fill the catalog's honest gaps as verified, properly licensed tools appear
+4. Find trustworthy contributors who share the mission
 
 ## What We Are Not Looking For
 
