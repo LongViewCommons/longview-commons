@@ -48,9 +48,9 @@ At minimum, agree on:
   relative's house) in case the first one is unavailable.
 - **How you will check in** — who calls whom, and how often, during a disruption.
 
-Write it down and put it where the whole household can see it — the same place
-as your [emergency shut-off card](TEMPLATES.md). A plan in everyone's head is
-a plan nobody has.
+Write it down — the [family communication plan
+template](TEMPLATES.md) is a fillable sheet for exactly this — and put it where
+the whole household can see it. A plan in everyone's head is a plan nobody has.
 
 ---
 

@@ -253,6 +253,48 @@ electrician's job.
 
 ---
 
+## 8. Family Communication Plan
+
+*From the [communication guide](COMMUNICATION.md). Fill this in once, keep a copy
+on the fridge, and make sure every household member — and your out-of-area
+contact — has a copy. A plan in everyone's head is a plan nobody has.*
+
+**Out-of-area contact** (the one everyone texts in an emergency; they do not
+live locally, so they can usually be reached when local service is down):
+
+- Name: ______________________________  Phone: ______________________________
+- How they should be contacted: ______________________________
+
+**Meeting places:**
+
+- If we get separated nearby: ______________________________
+- If we cannot get home (a wider disaster): ______________________________
+
+**How we check in during a disruption:**
+
+- Who calls or texts whom: ______________________________
+- How often: ______________________________
+
+**Ways to reach the people who matter** (at least two that do not depend on
+each other):
+
+| Person | Phone | Email / other | Notes |
+|---|---|---|---|
+| ________ | ________ | ________ | ________ |
+| ________ | ________ | ________ | ________ |
+| ________ | ________ | ________ | ________ |
+
+**Important local numbers** (write these on paper too — they work when the
+phone does not):
+
+- Poison control / non-emergency medical: ______________________________
+- Utility repair (power / water / gas): ______________________________
+- School or workplace for the kids: ______________________________
+
+**Last reviewed:** ________
+
+---
+
 ## License and how to improve these
 
 These templates are licensed under the
