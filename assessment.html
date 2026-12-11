@@ -314,7 +314,10 @@ document.getElementById("print").addEventListener("click", () => {
 
 document.getElementById("reset").addEventListener("click", () => {
   if (confirm("Clear all your answers and start over?")) {
-    document.getElementById("assessment").reset();
+    // NOTE: call the native reset via the prototype. A plain form.reset() would
+    // hit the form's named-property getter and return the <button id="reset">
+    // element (which shadows the method), throwing "reset is not a function".
+    HTMLFormElement.prototype.reset.call(document.getElementById("assessment"));
     document.querySelectorAll(".choices label").forEach(l => l.className = "");
     document.getElementById("results").classList.remove("show");
     window.scrollTo({top:0, behavior:"smooth"});
