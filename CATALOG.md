@@ -174,6 +174,12 @@ the layers below are easier to protect.
 - **Worth it:** **Stalled.** Last update was 2023. Listed for completeness and
   because its ideas are sound, but do not expect active support (~96 stars).
 
+**The commons' own guide:** the tools above help you *plan*; for actually growing,
+preserving, and storing your own food safely, see our plain-language
+[Food: Grow It, Preserve It, and Never Guess With Safety](FOOD.md) guide —
+safety-first home canning (USDA / National Center for Home Food Preservation /
+CDC sourced), plus freezing, drying, fermenting, and storage.
+
 ---
 
 ## 5. Energy

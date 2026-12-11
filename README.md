@@ -167,6 +167,7 @@ Current priorities:
 - [Practical Independence Assessment](https://longviewcommons.github.io/longview-commons/assessment.html) — interactive self-check: which systems you depend on, which you control, and what to tackle first
 - [Catalog](CATALOG.md) — verified open tools for practical independence, organized by layer, with honest notes on licenses and gaps
 - [Water Guide](WATER.md) — plain-language household guide to storing, filtering, and making water safe (CDC/EPA sourced)
+- [Food Guide](FOOD.md) — plain-language household guide to growing, preserving, and storing your own food safely (USDA / NCHFP / CDC sourced; safety-first canning)
 - [Repair Guide](REPAIR.md) — plain-language household guide to basic tools, common repairs, and safety boundaries (CPSC sourced, links to iFixit)
 - [Energy Guide](ENERGY.md) — plain-language household guide to understanding, reducing, and measuring home energy (DOE sourced; builds on OpenEnergyMonitor's open CC BY-SA work)
 - [Community & Skills Guide](COMMUNITY.md) — plain-language guide to household skills, neighbor relationships, and the sharing models (repair cafés, tool libraries, time banks) that turn them into infrastructure
