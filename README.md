@@ -147,20 +147,29 @@ Early contributions may include:
 - Offering relevant knowledge
 - Helping make resources understandable to ordinary families
 
-Contribution guidelines and communication channels will be added as the project develops.
+See [Contributing](CONTRIBUTING.md) for how to contribute and the terms that apply.
 
 ## Current Status
 
-This project is in its earliest formation stage.
+Longview Commons is early — one family, a public repository, and a growing set of
+plain-language resources — but the first phase of the work is real and finished:
 
-Current priorities:
+- The founding mission and principles are published.
+- The **Practical Independence Assessment** is live: a private, in-browser
+  self-check across the nine layers of household independence.
+- The first **practical guides** are written and linked below — water, food,
+  repair, energy, and community & skills — each sourced from public-health and
+  safety authorities and written for ordinary households.
+- The **catalog** of verified open tools is assembled, with honest notes on
+  licenses and gaps.
+- **Printable household templates** turn the guides into a concrete plan.
 
-1. Publish the founding mission
-2. Listen to real household concerns
-3. Identify common fragile dependencies
-4. Create the first Practical Independence Assessment
-5. Build the first useful public resources
-6. Find people who believe in the mission and want to contribute
+What comes next is the part only a community can do:
+
+1. Put these resources in front of real households and learn what is missing.
+2. Keep the guides current as science, rates, and local conditions change.
+3. Fill the catalog's honest gaps as verified, properly licensed tools appear.
+4. Grow the people who believe in the mission and want to contribute.
 
 ## Project Documents
 
