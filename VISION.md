@@ -82,6 +82,13 @@ We are measuring the work by what remains useful decades from now.
 
 ## Status
 
-This vision is early. The homestead does not exist yet. The catalog of systems is not built. The first public resource described in our [First Question](FIRST-QUESTION.md) is still ahead of us.
+This vision is early. The homestead does not exist yet — that is the long-term
+proof this document is reaching for.
 
-We are starting with the question, the principles, and the work in front of us — one household at a time.
+But the foundation is being laid in public: the catalog of open systems is
+assembled and honest about its licenses and gaps, the first practical guides
+(water, food, repair, energy, community) are written, the Practical Independence
+Assessment is live, and printable household templates turn them into a plan.
+
+We are starting with the question, the principles, and the work in front of us —
+one household at a time.
