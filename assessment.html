@@ -66,6 +66,7 @@
   .top h3{margin:0 0 4px; font-size:16px}
   .top .step{font-size:14px; margin:6px 0 0}
   .top .step b{color:var(--accent)}
+  .top .catlink{font-size:13px; margin:8px 0 0}
   .note{font-size:13px; color:var(--muted)}
   .openres{background:var(--card); border:1px solid var(--line); border-radius:8px; padding:14px 16px; margin:14px 0}
   .openres h3{margin:0 0 6px; font-size:15px}
@@ -149,49 +150,51 @@
 
 <script>
 // ---- Data: the nine layers ----
-// Each layer: name, plain description, and a concrete first step keyed to control level.
+// Each layer: name, plain description, a concrete first step keyed to control level,
+// and a link to the matching section of the Longview Commons catalog.
+const CATALOG_BASE = "https://github.com/LongViewCommons/longview-commons/blob/main/CATALOG.md";
 const LAYERS = [
-  {id:"info", name:"Information & data",
+  {id:"info", name:"Information & data", catalog:CATALOG_BASE+"#1-information--data",
    desc:"Your photos, files, records, and the knowledge your household runs on. Who holds them?",
    steps:{own:"You control this — keep it that way. Make sure your backups are current and test that you can actually restore from one.",
           rent:"You're renting this. Start a second copy somewhere you control (an external drive at home is a fine start). One offline copy beats a thousand sync promises.",
           dep:"You depend on someone else for this. Pick your three most important things (photos, documents, records) and get a copy you hold yourself this month."}},
-  {id:"comm", name:"Communication",
+  {id:"comm", name:"Communication", catalog:CATALOG_BASE+"#2-communication",
    desc:"Phone, email, internet. Can the people who matter reach you if a platform or account disappears?",
    steps:{own:"You control this. Keep at least one way to be reached that doesn't depend on a single company.",
           rent:"You're renting this. Make sure close family has a way to reach you that doesn't die with one app or account.",
           dep:"You depend on someone else to reach people. Identify a backup way to be contacted — a shared list, a cheap radio, a neighbor — and test it."}},
-  {id:"money", name:"Money & banking",
+  {id:"money", name:"Money & banking", catalog:CATALOG_BASE+"#3-money--banking",
    desc:"Accounts, payment, identity. What happens if a bank locks you out or an account is frozen?",
    steps:{own:"You control this. Know how you'd move or access your money without a single app or card.",
           rent:"You're renting this. Keep a small cash reserve and know the one phone number that can actually unlock your account.",
           dep:"You depend on someone else for access to money. Put a plan in place: a second account, trusted people who can help, cash on hand."}},
-  {id:"food", name:"Food",
+  {id:"food", name:"Food", catalog:CATALOG_BASE+"#4-food",
    desc:"How much of what you eat you grow, store, or preserve yourself versus buy fully prepared.",
    steps:{own:"You control a good part of this. Document what works — seed saving, preservation — so next season is easier.",
           rent:"You're renting this. Pick one meal your household could grow or preserve itself within a month and start there.",
           dep:"You depend entirely on supply chains for this. Learn to store one staple, and know where your nearest food source is if shelves empty."}},
-  {id:"energy", name:"Energy",
+  {id:"energy", name:"Energy", catalog:CATALOG_BASE+"#5-energy",
    desc:"Your power source, any backup, and whether you could generate or store some yourself.",
    steps:{own:"You control this. Keep the system maintained and know how to isolate it safely in an outage.",
           rent:"You're renting this. Know what powers your essentials in an outage and what you'd replace first.",
           dep:"You depend on the grid completely. Identify your must-run devices (fridge, medical, heat) and the cheapest way to keep them alive for a day."}},
-  {id:"water", name:"Water",
+  {id:"water", name:"Water", catalog:CATALOG_BASE+"#gaps--where-the-open-world-is-still-missing-tools",
    desc:"Your supply, how you filter or store it, and whether you have a backup if it's cut off.",
    steps:{own:"You control this. Test your filtration and keep stored water rotated.",
           rent:"You're renting this. Make sure you can store and filter drinking water for several days.",
           dep:"You depend on piped water entirely. Keep a few days of stored drinking water and know how to filter what you can't avoid."}},
-  {id:"repair", name:"Tools & repair",
+  {id:"repair", name:"Tools & repair", catalog:CATALOG_BASE+"#gaps--where-the-open-world-is-still-missing-tools",
    desc:"Whether you can fix what you own, and whether you have the tools and skills to do it.",
    steps:{own:"You control this. Keep fixing things — a repaired object is independence you can hold.",
           rent:"You're renting this. Pick one broken thing and actually fix it, or learn the skill on it.",
           dep:"You depend on others to fix everything. Learn one repair end to end — the first one is the hardest and then it compounds."}},
-  {id:"shelter", name:"Shelter & land",
+  {id:"shelter", name:"Shelter & land", catalog:CATALOG_BASE+"#8-shelter--land",
    desc:"Whether you own or rent, can maintain, modify, and survive in the place you live.",
    steps:{own:"You control this. Know how to maintain and modify it — and what you'd do if you couldn't pay for a year.",
           rent:"You're renting this. Learn the maintenance your home needs, and what your rights are if your landlord changes the terms.",
           dep:"You depend on housing you can't control. Understand what you'd need to live somewhere you could call yours, even a step at a time."}},
-  {id:"community", name:"Community & skills",
+  {id:"community", name:"Community & skills", catalog:CATALOG_BASE+"#gaps--where-the-open-world-is-still-missing-tools",
    desc:"Who you can genuinely rely on, who relies on you, and what skills live in your household.",
    steps:{own:"You control this — and that's rarer than it sounds. Keep investing in the relationships and the skills you pass on.",
           rent:"You're partly dependent here. Name two or three people you could really count on, and one skill worth writing down.",
@@ -264,7 +267,8 @@ document.getElementById("build").addEventListener("click", () => {
       const d = document.createElement("div");
       d.className = "top";
       d.innerHTML = `<h3>${idx+1}. ${r.L.name} — ${CONTROL[r.v].label.toLowerCase()}</h3>
-        <p class="step"><b>First step:</b> ${r.L.steps[r.v]}</p>`;
+        <p class="step"><b>First step:</b> ${r.L.steps[r.v]}</p>
+        <p class="catlink"><a href="${r.L.catalog}" target="_blank" rel="noopener">In the catalog: ${r.L.name} →</a></p>`;
       topsDiv.appendChild(d);
     });
   }
