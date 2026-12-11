@@ -1,0 +1,222 @@
+# Household Independence Templates
+
+*Part of the [Longview Commons](README.md) — plain, fill-in tools that turn the
+guides into something your household can actually do.*
+
+The guides in this commons ([water](WATER.md), [food](FOOD.md),
+[repair](REPAIR.md), [energy](ENERGY.md), [community](COMMUNITY.md)) teach the
+*why* and the *how*. These templates are the *do* — printable, fill-in sheets
+that turn all that reading into a plan your family can hold, mark up, and stick
+on the fridge.
+
+How to use them: copy the ones you want, fill them in on a computer or print
+them and use a pen, and revisit them seasonally. A blank template is worth
+nothing; a filled-in one is a real plan. Start with the **Household Independence
+Plan** if you are new, or grab the single sheet that matches what you are working
+on.
+
+> **The one idea to keep:** independence is built in small, concrete steps that
+> a household writes down. A skill you record survives you. A plan on the fridge
+> gets used; a plan in your head gets forgotten.
+
+---
+
+## 1. Household Independence Plan
+
+*The master worksheet. One page that ties everything together. (Pairs with the
+[Practical Independence Assessment](https://longviewcommons.github.io/longview-commons/assessment.html).)*
+
+**Household**
+
+- Names / people: _______________________________
+- Number of people: ____   Pets: ____   Hot climate? Y / N
+
+**Where you stand, by layer** — mark each: **C** = you control it, **R** = you
+rent/subscribe, **D** = you depend on someone/something else.
+
+| Layer | C / R / D | One first step | Target date |
+|---|---|---|---|
+| Water & storage | ____ | ______________________________ | ________ |
+| Food | ____ | ______________________________ | ________ |
+| Energy | ____ | ______________________________ | ________ |
+| Repair & tools | ____ | ______________________________ | ________ |
+| Information & data | ____ | ______________________________ | ________ |
+| Communication | ____ | ______________________________ | ________ |
+| Money & banking | ____ | ______________________________ | ________ |
+| Community & skills | ____ | ______________________________ | ________ |
+
+**Your top three priorities** (the ones that nag at you most):
+
+1. _______________________________________________
+2. _______________________________________________
+3. _______________________________________________
+
+**Reviewed on:** ________  **Next review:** ________
+
+---
+
+## 2. Household Skills Inventory
+
+*From the [community & skills guide](COMMUNITY.md). Undocumented skill is a
+single point of failure — write it down.*
+
+**What each person can do** (cooking from scratch, canning, sewing, bike repair,
+carpentry, gardening, animal care, first aid, plumbing, electrical, code,
+childcare, elder care, — add your own):
+
+- ______________________________ : ______________________________
+- ______________________________ : ______________________________
+- ______________________________ : ______________________________
+
+**What this household always asks someone else for** (each is a skill worth
+learning):
+
+- _______________________________________________
+- _______________________________________________
+
+**Endangered skills** — held by only one person, or by someone who may not be
+around much longer. *Record these first* (write it down, film it, or do it
+alongside them once):
+
+- _______________________________________________
+- _______________________________________________
+
+**One skill to learn this year** (aim for one that reduces dependence — see the
+[community guide](COMMUNITY.md), section 3):
+
+- _______________________________________________  — learn from: ______________
+
+**One skill to teach this year** (a skill that dies if it is never taught):
+
+- _______________________________________________  — teach to: ______________
+
+---
+
+## 3. Water Storage & Rotation Log
+
+*From the [water guide](WATER.md). Target: 1 gallon per person per day, 3 days
+minimum, 2 weeks if you can. Rotate every 6 months.*
+
+**Your household's target:** ____ people × ____ days = ____ gallons to store.
+
+| Container | Size (gal) | Filled on | Rotate by | Location | Notes |
+|---|---|---|---|---|---|
+| ____________ | ______ | ________ | ________ | ________ | ________ |
+| ____________ | ______ | ________ | ________ | ________ | ________ |
+| ____________ | ______ | ________ | ________ | ________ | ________ |
+| ____________ | ______ | ________ | ________ | ________ | ________ |
+| ____________ | ______ | ________ | ________ | ________ | ________ |
+| ____________ | ______ | ________ | ________ | ________ | ________ |
+
+**Total stored:** ____ gallons   **Target:** ____ gallons   **Shortfall:** ____
+
+- Main water shut-off valve location: ______________________________
+- Water purification on hand? (bleach / tablets / filter) ______________
+- Stored in a cool (50–70°F), dark place? Y / N
+
+---
+
+## 4. Emergency Info & Shut-Off Card
+
+*Fill this in once, keep a copy on the fridge and one in your go-bag / phone
+notes. From the [repair](REPAIR.md) and [energy](ENERGY.md) guides.*
+
+**Shut-off locations** (know these before you need them):
+
+- Main **water** shut-off: ______________________________
+- **Electrical** panel location: ______________________________
+- **Gas** shut-off: ______________________________
+  *(If you smell gas — rotten eggs — do NOT flip switches. Leave, and call your
+  gas company or 911 from outside. Gas work is for a professional.)*
+
+**Utility contacts:**
+
+- Electric: ______________________________  Account #: ____________
+- Gas: ______________________________  Account #: ____________
+- Water: ______________________________
+
+**People who can help:**
+
+- Out-of-town contact (the one everyone calls): ______________________________
+- Neighbor with keys / who can check on us: ______________________________
+- Doctor / pharmacy: ______________________________
+
+**Important documents** (where the copies are): ______________________________
+
+**Last reviewed:** ________
+
+---
+
+## 5. Home Maintenance Schedule
+
+*From the [repair guide](REPAIR.md). The cheapest repair is the one you never
+need. Check these off as you go.*
+
+**Monthly**
+
+- [ ] Test smoke and carbon-monoxide alarms
+- [ ] Look for under-sink leaks
+
+**Seasonally**
+
+- [ ] Change HVAC filter
+- [ ] Clean the dryer lint trap (every load) and vent (yearly)
+- [ ] Clean refrigerator coils
+- [ ] Test the sump pump before storm season
+- [ ] Check weather stripping and caulk on doors/windows
+
+**Annually**
+
+- [ ] Have chimney, flue, and fuel-burning appliances inspected by a professional
+- [ ] Clean gutters
+- [ ] Flush the water heater (per its manual)
+- [ ] Confirm you know your main water shut-off (and that it works)
+
+---
+
+## 6. Garden & Preservation Planner
+
+*From the [food guide](FOOD.md). Grow for your real table; preserve what you
+actually eat. Canning safety rules are not optional — see the
+[food guide](FOOD.md), section 1.*
+
+**What we will grow** (crops your household actually eats):
+
+| Crop | How much / how many | For eating fresh | For preserving |
+|---|---|---|---|
+| ____________ | ________ | ____ | ____ |
+| ____________ | ________ | ____ | ____ |
+| ____________ | ________ | ____ | ____ |
+| ____________ | ________ | ____ | ____ |
+
+**Preservation plan** (what, which method, when):
+
+- _______________________________________________ → can / freeze / dry / ferment
+- _______________________________________________ → can / freeze / dry / ferment
+- _______________________________________________ → can / freeze / dry / ferment
+
+**Seed to save from this season's best plants:** ______________________________
+
+**Where preserved food is stored** (cool, dark, 50–70°F): ______________________________
+
+> **Safety reminder:** low-acid foods (vegetables, meats, soups) **must** be
+> pressure-canned; high-acid foods (fruits, pickles) can be water-bath canned.
+> Tomatoes and figs must be acidified. Follow the USDA guide exactly, adjust for
+> your altitude, and when in doubt — throw it out. Never taste food to test it.
+
+---
+
+## License and how to improve these
+
+These templates are licensed under the
+[Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA
+4.0)](LICENSE.md) — the same license as the rest of Longview Commons. Print
+them, fill them in, adapt them for your household, and share your improved
+versions — that is exactly what they are for. As long as you credit Longview
+Commons, link to the license, note your changes, and license what you make under
+the same terms, you are free to use them for any purpose.
+
+Have a template that works better, or a household situation these miss? Open an
+issue or pull request on the
+[repository](https://github.com/LongViewCommons/longview-commons), or see
+[CONTRIBUTING.md](CONTRIBUTING.md).
