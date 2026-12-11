@@ -117,7 +117,12 @@ a skill that compounds (see the [community & skills guide](COMMUNITY.md)).
   canning tomatoes, pickling cucumbers, drying onions and peppers, storage
   carrots, potatoes, and winter squash.
 
-*Free, local, authoritative growing help: your [state/county extension office](https://nifa.usda.gov/land-grant-colleges-and-universities-partner-website-directory?state=All&type=Extension&=Apply). For planning layouts, the catalog lists open tools like [Open Garden Planner](https://github.com/cofade/open-garden-planner) and powerplant.*
+*Free, local, authoritative growing help comes from your **state's Cooperative
+Extension office** — each state's land-grant university runs one, and it publishes
+exactly what grows in your region (search "[your state] cooperative extension").
+The [Extension Foundation](https://extension.org/) is a national partner to the
+system. For planning layouts, the catalog lists open tools like
+[Open Garden Planner](https://github.com/cofade/open-garden-planner) and powerplant.*
 
 ---
 
@@ -211,7 +216,7 @@ about the trade:
 - CDC — [Home-Canned Foods (Botulism prevention)](https://www.cdc.gov/botulism/prevention/home-canned-foods.html)
 - National Center for Home Food Preservation — [Ensuring Safe Canned Foods](https://nchfp.uga.edu/how/can/general-information/ensuring-safe-canned-foods/) and the [NCHFP home](https://nchfp.uga.edu/)
 - USDA — [Complete Guide to Home Canning](https://nchfp.uga.edu/resources/category/usda-guide) (the authoritative reference for all canning)
-- USDA/NIFA — [State and County Extension Services](https://nifa.usda.gov/land-grant-colleges-and-universities-partner-website-directory?state=All&type=Extension&=Apply) (free, local growing and preserving help)
+- Cooperative Extension System — via your state's land-grant university (search "[your state] cooperative extension"); national partner: [Extension Foundation](https://extension.org/) (free, local growing and preserving help)
 
 This guide condenses the safety rules and preservation methods from these
 authoritative sources into plain language so a household can act on them safely.
