@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Practical Independence Assessment — Longview Commons</title>
+<style>
+  :root{
+    --ink:#1a1a1a; --muted:#555; --line:#d8d8d8; --bg:#fbfbF7;
+    --card:#ffffff; --accent:#2f6d4f; --accent-soft:#e8f1ec;
+    --warn:#a8501f; --warn-soft:#fbeee4; --own:#2f6d4f; --rent:#a8501f; --dep:#8a2b2b;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  }
+  .wrap{max-width:760px; margin:0 auto; padding:28px 20px 80px}
+  header.masthead{border-bottom:3px solid var(--accent); padding-bottom:18px; margin-bottom:8px}
+  .org{font-size:13px; letter-spacing:.12em; text-transform:uppercase; color:var(--accent); font-weight:700}
+  h1{font-size:30px; line-height:1.15; margin:6px 0 4px}
+  .sub{color:var(--muted); font-size:15px; margin:0}
+  .privacy{
+    background:var(--accent-soft); border:1px solid #cfe3d8; border-radius:8px;
+    padding:12px 14px; font-size:14px; margin:18px 0 26px;
+  }
+  .privacy b{color:var(--accent)}
+  .intro{font-size:15px; margin:0 0 24px}
+  fieldset{
+    border:1px solid var(--line); border-radius:10px; background:var(--card);
+    margin:0 0 16px; padding:16px 18px 18px;
+  }
+  legend{font-weight:700; font-size:17px; padding:0 6px}
+  .qdesc{color:var(--muted); font-size:14px; margin:2px 0 12px}
+  .choices{display:flex; flex-wrap:wrap; gap:8px}
+  .choices label{
+    flex:1 1 180px; border:1px solid var(--line); border-radius:8px; padding:10px 12px;
+    cursor:pointer; font-size:14px; background:#fff; display:flex; gap:8px; align-items:flex-start;
+  }
+  .choices label:hover{border-color:var(--accent)}
+  .choices input{margin-top:2px}
+  .choices label.sel-own{border-color:var(--own); background:#eef6f1}
+  .choices label.sel-rent{border-color:var(--rent); background:var(--warn-soft)}
+  .choices label.sel-dep{border-color:var(--dep); background:#f7ecec}
+  .gone{margin-top:12px}
+  .gone label{font-size:13px; color:var(--muted); display:block; margin-bottom:4px}
+  .gone input[type=text]{width:100%; padding:8px 10px; border:1px solid var(--line); border-radius:6px; font:inherit}
+  .open q{display:block}
+  textarea{width:100%; min-height:64px; padding:10px; border:1px solid var(--line); border-radius:6px; font:inherit; resize:vertical}
+  .actions{display:flex; gap:10px; flex-wrap:wrap; margin:26px 0}
+  button{
+    font:inherit; font-weight:600; border-radius:8px; padding:11px 18px; cursor:pointer; border:1px solid transparent;
+  }
+  .primary{background:var(--accent); color:#fff}
+  .primary:hover{background:#25573f}
+  .ghost{background:#fff; border-color:var(--line); color:var(--ink)}
+  .ghost:hover{border-color:var(--accent)}
+  #results{display:none; margin-top:8px}
+  #results.show{display:block}
+  .map{width:100%; border-collapse:collapse; font-size:14px; margin:10px 0 22px}
+  .map th,.map td{border:1px solid var(--line); padding:8px 10px; text-align:left; vertical-align:top}
+  .map th{background:#f0f0ea; font-size:13px}
+  .pill{display:inline-block; padding:2px 9px; border-radius:999px; font-size:12px; font-weight:700; color:#fff}
+  .pill.own{background:var(--own)} .pill.rent{background:var(--rent)} .pill.dep{background:var(--dep)} .pill.na{background:#999}
+  .top{border:1px solid var(--line); border-left:4px solid var(--warn); border-radius:8px; background:var(--card); padding:14px 16px; margin:0 0 12px}
+  .top h3{margin:0 0 4px; font-size:16px}
+  .top .step{font-size:14px; margin:6px 0 0}
+  .top .step b{color:var(--accent)}
+  .note{font-size:13px; color:var(--muted)}
+  .openres{background:var(--card); border:1px solid var(--line); border-radius:8px; padding:14px 16px; margin:14px 0}
+  .openres h3{margin:0 0 6px; font-size:15px}
+  footer{margin-top:40px; padding-top:16px; border-top:1px solid var(--line); font-size:13px; color:var(--muted)}
+  a{color:var(--accent)}
+  @media print{
+    body{background:#fff}
+    .actions,.privacy{display:none}
+    fieldset{break-inside:avoid; border-color:#bbb}
+    #results{display:block !important}
+    .wrap{max-width:none; padding:0}
+    a{color:inherit; text-decoration:none}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="masthead">
+    <div class="org">Longview Commons</div>
+    <h1>Practical Independence Assessment</h1>
+    <p class="sub">A five-minute check on which systems your life depends on — and which ones you actually control.</p>
+  </header>
+
+  <div class="privacy">
+    <b>This tool respects your privacy.</b> It runs entirely in your browser. Nothing you type is sent anywhere,
+    stored, or tracked. You can close this file and it leaves no trace. Print it or keep it — it's yours.
+  </div>
+
+  <p class="intro">
+    Go through each area below and choose the one answer that's true for your household.
+    There are no wrong answers — this is a mirror, not a test. When you're done, press
+    <b>Build my vulnerability map</b> to see your top three priorities and one first step for each.
+  </p>
+
+  <form id="assessment">
+    <div id="questions"></div>
+
+    <fieldset class="open">
+      <legend>10. Your biggest vulnerability</legend>
+      <p class="qdesc">In one or two sentences: what would hurt most if it disappeared or became unavailable tomorrow?</p>
+      <textarea id="open1" placeholder="e.g. If my phone plan was cut off, I'd lose contact with my daughter and my 2FA for everything."></textarea>
+    </fieldset>
+
+    <fieldset class="open">
+      <legend>11. One thing you could own within a year</legend>
+      <p class="qdesc">What's one system you could realistically take back control of in the next twelve months?</p>
+      <textarea id="open2" placeholder="e.g. An offline backup of all our family photos and documents."></textarea>
+    </fieldset>
+
+    <div class="actions">
+      <button type="button" class="primary" id="build">Build my vulnerability map</button>
+      <button type="button" class="ghost" id="print">Print / Save as PDF</button>
+      <button type="button" class="ghost" id="reset">Start over</button>
+    </div>
+  </form>
+
+  <div id="results">
+    <h2 style="font-size:22px;margin:6px 0 2px">Your vulnerability map</h2>
+    <p class="note">Green = you control it. Orange = you rent or subscribe. Red = you depend on someone or something else.</p>
+    <table class="map" id="maptable">
+      <thead><tr><th>Area</th><th>You…</th><th>If it's gone tomorrow</th></tr></thead>
+      <tbody></tbody>
+    </table>
+
+    <h2 style="font-size:20px;margin:18px 0 6px">Your top three priorities</h2>
+    <p class="note">Based on what you marked. These are starting points, not a verdict — pick the one that nags at you most.</p>
+    <div id="tops"></div>
+
+    <div class="openres" id="openblock" style="display:none">
+      <h3>You said…</h3>
+      <div id="openanswers"></div>
+    </div>
+  </div>
+
+  <footer>
+    Longview Commons — building practical independence through open technology, shared knowledge,
+    resilient systems, and long-term stewardship. This assessment is free to use, share, and adapt
+    under CC BY-SA 4.0.
+  </footer>
+</div>
+
+<script>
+// ---- Data: the nine layers ----
+// Each layer: name, plain description, and a concrete first step keyed to control level.
+const LAYERS = [
+  {id:"info", name:"Information & data",
+   desc:"Your photos, files, records, and the knowledge your household runs on. Who holds them?",
+   steps:{own:"You control this — keep it that way. Make sure your backups are current and test that you can actually restore from one.",
+          rent:"You're renting this. Start a second copy somewhere you control (an external drive at home is a fine start). One offline copy beats a thousand sync promises.",
+          dep:"You depend on someone else for this. Pick your three most important things (photos, documents, records) and get a copy you hold yourself this month."}},
+  {id:"comm", name:"Communication",
+   desc:"Phone, email, internet. Can the people who matter reach you if a platform or account disappears?",
+   steps:{own:"You control this. Keep at least one way to be reached that doesn't depend on a single company.",
+          rent:"You're renting this. Make sure close family has a way to reach you that doesn't die with one app or account.",
+          dep:"You depend on someone else to reach people. Identify a backup way to be contacted — a shared list, a cheap radio, a neighbor — and test it."}},
+  {id:"money", name:"Money & banking",
+   desc:"Accounts, payment, identity. What happens if a bank locks you out or an account is frozen?",
+   steps:{own:"You control this. Know how you'd move or access your money without a single app or card.",
+          rent:"You're renting this. Keep a small cash reserve and know the one phone number that can actually unlock your account.",
+          dep:"You depend on someone else for access to money. Put a plan in place: a second account, trusted people who can help, cash on hand."}},
+  {id:"food", name:"Food",
+   desc:"How much of what you eat you grow, store, or preserve yourself versus buy fully prepared.",
+   steps:{own:"You control a good part of this. Document what works — seed saving, preservation — so next season is easier.",
+          rent:"You're renting this. Pick one meal your household could grow or preserve itself within a month and start there.",
+          dep:"You depend entirely on supply chains for this. Learn to store one staple, and know where your nearest food source is if shelves empty."}},
+  {id:"energy", name:"Energy",
+   desc:"Your power source, any backup, and whether you could generate or store some yourself.",
+   steps:{own:"You control this. Keep the system maintained and know how to isolate it safely in an outage.",
+          rent:"You're renting this. Know what powers your essentials in an outage and what you'd replace first.",
+          dep:"You depend on the grid completely. Identify your must-run devices (fridge, medical, heat) and the cheapest way to keep them alive for a day."}},
+  {id:"water", name:"Water",
+   desc:"Your supply, how you filter or store it, and whether you have a backup if it's cut off.",
+   steps:{own:"You control this. Test your filtration and keep stored water rotated.",
+          rent:"You're renting this. Make sure you can store and filter drinking water for several days.",
+          dep:"You depend on piped water entirely. Keep a few days of stored drinking water and know how to filter what you can't avoid."}},
+  {id:"repair", name:"Tools & repair",
+   desc:"Whether you can fix what you own, and whether you have the tools and skills to do it.",
+   steps:{own:"You control this. Keep fixing things — a repaired object is independence you can hold.",
+          rent:"You're renting this. Pick one broken thing and actually fix it, or learn the skill on it.",
+          dep:"You depend on others to fix everything. Learn one repair end to end — the first one is the hardest and then it compounds."}},
+  {id:"shelter", name:"Shelter & land",
+   desc:"Whether you own or rent, can maintain, modify, and survive in the place you live.",
+   steps:{own:"You control this. Know how to maintain and modify it — and what you'd do if you couldn't pay for a year.",
+          rent:"You're renting this. Learn the maintenance your home needs, and what your rights are if your landlord changes the terms.",
+          dep:"You depend on housing you can't control. Understand what you'd need to live somewhere you could call yours, even a step at a time."}},
+  {id:"community", name:"Community & skills",
+   desc:"Who you can genuinely rely on, who relies on you, and what skills live in your household.",
+   steps:{own:"You control this — and that's rarer than it sounds. Keep investing in the relationships and the skills you pass on.",
+          rent:"You're partly dependent here. Name two or three people you could really count on, and one skill worth writing down.",
+          dep:"You depend on others for most of this. Build one real reciprocal relationship, and write down one skill your household has."}}
+];
+
+const CONTROL = {own:{label:"Control it",cls:"own",score:0}, rent:{label:"Rent / subscribe",cls:"rent",score:1}, dep:{label:"Depend on it",cls:"dep",score:2}};
+
+// ---- Build the questions ----
+const qroot = document.getElementById("questions");
+LAYERS.forEach((L, i) => {
+  const fs = document.createElement("fieldset");
+  fs.innerHTML = `
+    <legend>${i+1}. ${L.name}</legend>
+    <p class="qdesc">${L.desc}</p>
+    <div class="choices" data-layer="${L.id}">
+      <label data-v="own"><input type="radio" name="${L.id}" value="own"><span><b>I own / control it</b></span></label>
+      <label data-v="rent"><input type="radio" name="${L.id}" value="rent"><span><b>I rent / subscribe</b></span></label>
+      <label data-v="dep"><input type="radio" name="${L.id}" value="dep"><span><b>I depend on someone/something else</b></span></label>
+    </div>
+    <div class="gone">
+      <label for="gone_${L.id}">Optional: what happens if it's gone tomorrow?</label>
+      <input type="text" id="gone_${L.id}" placeholder="one line, or skip">
+    </div>`;
+  qroot.appendChild(fs);
+});
+
+// highlight selected choice
+qroot.addEventListener("change", e => {
+  if (e.target.type !== "radio") return;
+  const group = e.target.closest(".choices");
+  group.querySelectorAll("label").forEach(l => l.className = "");
+  const lab = e.target.closest("label");
+  lab.className = "sel-" + e.target.value;
+});
+
+// ---- Build results ----
+function val(name){ const el = document.querySelector(`input[name="${name}"]:checked`); return el ? el.value : null; }
+
+document.getElementById("build").addEventListener("click", () => {
+  const rows = [];
+  let unanswered = 0;
+  LAYERS.forEach(L => {
+    const v = val(L.id);
+    if (!v) unanswered++;
+    const gone = document.getElementById("gone_"+L.id).value.trim();
+    rows.push({L, v, gone});
+  });
+
+  const tbody = document.querySelector("#maptable tbody");
+  tbody.innerHTML = "";
+  rows.forEach(r => {
+    const tr = document.createElement("tr");
+    const ctrl = r.v ? `<span class="pill ${CONTROL[r.v].cls}">${CONTROL[r.v].label}</span>` : `<span class="pill na">not answered</span>`;
+    tr.innerHTML = `<td><b>${r.L.name}</b></td><td>${ctrl}</td><td>${r.gone ? escapeHtml(r.gone) : "<span class='note'>—</span>"}</td>`;
+    tbody.appendChild(tr);
+  });
+
+  // rank: unanswered treated as "depend" (worst case) so nothing hides; noted separately
+  const scored = rows.map(r => ({...r, score: r.v ? CONTROL[r.v].score : 2, skipped:!r.v}));
+  const ranked = [...scored].sort((a,b) => b.score - a.score || a.L.name.localeCompare(b.L.name));
+  const tops = ranked.filter(r => !r.skipped).slice(0,3);
+
+  const topsDiv = document.getElementById("tops");
+  topsDiv.innerHTML = "";
+  if (tops.length === 0) {
+    topsDiv.innerHTML = `<p class="note">Answer at least one area and press the button again.</p>`;
+  } else {
+    tops.forEach((r, idx) => {
+      const d = document.createElement("div");
+      d.className = "top";
+      d.innerHTML = `<h3>${idx+1}. ${r.L.name} — ${CONTROL[r.v].label.toLowerCase()}</h3>
+        <p class="step"><b>First step:</b> ${r.L.steps[r.v]}</p>`;
+      topsDiv.appendChild(d);
+    });
+  }
+
+  // open answers
+  const o1 = document.getElementById("open1").value.trim();
+  const o2 = document.getElementById("open2").value.trim();
+  const ob = document.getElementById("openblock");
+  if (o1 || o2) {
+    ob.style.display = "block";
+    let html = "";
+    if (o1) html += `<p><b>Biggest vulnerability:</b> ${escapeHtml(o1)}</p>`;
+    if (o2) html += `<p><b>Could own within a year:</b> ${escapeHtml(o2)}</p>`;
+    document.getElementById("openanswers").innerHTML = html;
+  } else { ob.style.display = "none"; }
+
+  if (unanswered > 0) {
+    topsDiv.innerHTML += `<p class="note">${unanswered} area${unanswered>1?"s":""} left unanswered — they show as "not answered" in your map and aren't ranked. Answering them makes the map truer.</p>`;
+  }
+
+  document.getElementById("results").classList.add("show");
+  document.getElementById("results").scrollIntoView({behavior:"smooth"});
+});
+
+function escapeHtml(s){ return s.replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])); }
+
+document.getElementById("print").addEventListener("click", () => {
+  // make sure results are visible before printing
+  if (!document.getElementById("results").classList.contains("show")) {
+    document.getElementById("build").click();
+  }
+  setTimeout(() => window.print(), 150);
+});
+
+document.getElementById("reset").addEventListener("click", () => {
+  if (confirm("Clear all your answers and start over?")) {
+    document.getElementById("assessment").reset();
+    document.querySelectorAll(".choices label").forEach(l => l.className = "");
+    document.getElementById("results").classList.remove("show");
+    window.scrollTo({top:0, behavior:"smooth"});
+  }
+});
+</script>
+</body>
+</html>
