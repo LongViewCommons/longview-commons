@@ -40,7 +40,8 @@ Most of us carry money as a balance in an app. That balance is convenient, but
 it is also a dependency: it needs a phone, a network, a working app, and a bank
 that is not having an outage or flagging your account.
 
-Worth being honest about, once, in writing:
+Worth being honest about, once, in writing (the [financial resilience
+sheet](TEMPLATES.md) is a fill-in sheet for all of this):
 
 - **If your main card and app stopped working today, how would you buy food,
   gas, or medicine in the next hour?** If the honest answer is "I couldn't,"

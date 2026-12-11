@@ -34,7 +34,9 @@ recommends specific software, it points to open tools already verified in the
 ## 1. Know what you would actually miss
 
 Before securing anything, list what matters. Most households discover the list
-is shorter than they feared and more valuable than they realized.
+is shorter than they feared and more valuable than they realized. (The
+[data inventory & backup log template](TEMPLATES.md) is a fill-in sheet for all
+of this.)
 
 Write down, honestly:
 

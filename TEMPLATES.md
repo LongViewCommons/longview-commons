@@ -297,6 +297,78 @@ phone does not):
 
 ---
 
+## 9. Data Inventory & Backup Log
+
+*From the [information guide](INFORMATION.md). List what you would actually miss,
+then track a copy of each in more than one place. One copy is no copies.*
+
+**What this household would miss** (check what applies, then add your own):
+
+- [ ] Family photos and videos
+- [ ] Important documents (certificates, deeds, insurance, wills, medical records)
+- [ ] Money records (statements, big-purchase receipts, warranties)
+- [ ] Passwords and account access (see the password-manager note below)
+- [ ] Other: ______________________________
+
+**Backup log** — one row per important item. "Where" should name a real place
+you could actually reach in a hurry.
+
+| Item | Main copy (where) | Backup 1 (where) | Backup 2 / off-site (where) | Last tested (date you restored it) |
+|---|---|---|---|---|
+| ________ | ________ | ________ | ________ | ________ |
+| ________ | ________ | ________ | ________ | ________ |
+| ________ | ________ | ________ | ________ | ________ |
+| ________ | ________ | ________ | ________ | ________ |
+
+**Passwords:** managed in a password manager? ________ (which one: ________________)
+Master password protected with MFA? ________
+
+**Accounts you cannot lose access to** (email, banking, government) — and a way
+to recover each if you forgot the password:
+
+- ______________________________  Recovery method: ______________________________
+- ______________________________  Recovery method: ______________________________
+
+**Last reviewed:** ________
+
+---
+
+## 10. Financial Resilience Sheet
+
+*From the [money guide](MONEY.md). Fill this in once and keep it with your
+important documents. It is for reaching your money and covering a surprise —
+not investment advice.*
+
+**Cash buffer at home:** amount kept: $________  Location: ____________________
+(small bills are more useful than big ones during an outage).
+
+**How you would reach your money with no apps or cards:**
+
+- The phone number that can actually unlock your account: ____________________
+- A second way to reach money (a second card, a different institution): ________
+  ________
+- Where your important financial documents are kept: ____________________
+
+**Not all in one place:**
+
+- Primary institution: ____________________  Roughly how much is there: ____________
+- Second institution (if any): ____________________  Roughly how much: ____________
+- Do you know the FDIC / NCUA insurance limit that applies to you? Y / N
+
+**Identity protection:**
+
+- Credit frozen? Y / N  (place it separately with each of the three bureaus)
+- When you last checked your credit reports: ________
+- If your identity is stolen: go to IdentityTheft.gov and keep the recovery plan.
+
+**A person who can help if you cannot act** (knows where things are):
+
+- Name: ____________________  Phone: ____________________
+
+**Last reviewed:** ________
+
+---
+
 ## License and how to improve these
 
 These templates are licensed under the
