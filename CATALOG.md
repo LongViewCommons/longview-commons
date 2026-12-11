@@ -223,9 +223,12 @@ Honesty matters more than a full-looking list. These areas of independence do
 not yet have a strong, verified, properly licensed open tool to recommend. We
 are tracking them as places to build or adopt, not pretending they are covered.
 
-- **Water (6)** — nothing verified. Storage, filtration, and backup guidance is
-  mostly scattered or commercial. The few "water quality" repos we found are
-  student or demo projects, not household tools.
+- **Water (6)** — no strong external tool verified yet: storage, filtration, and
+  backup guidance is mostly scattered or commercial, and the few "water quality"
+  repos we found are student or demo projects, not household tools. In the
+  meantime the commons has started filling the gap itself — see our plain-language
+  [Water: Storage, Filtration, and Making It Safe](WATER.md) guide — and we are
+  still glad to adopt or recommend a good open tool if one exists.
 - **Repair (7)** — the big resource (iFixit) is licensed **non-commercial**, so
   we can link to it but not fold it into the commons. Open repair-manual efforts
   are worth watching.
