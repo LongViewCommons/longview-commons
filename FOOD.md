@@ -12,7 +12,7 @@ This guide is the household food layer of practical independence: growing some
 of what you eat, preserving the harvest so it lasts, and storing it so it stays
 good. It is written safety-first, because home food preservation is the one
 place in this commons where a mistake can literally kill you. Read the safety
-section before you can anything, and follow it exactly.
+section before you can do anything, and follow it exactly.
 
 > **The one idea to keep:** home canning is not crafts, it is food safety. The
 > rules about *acid* and *pressure* are not suggestions or traditions — they are

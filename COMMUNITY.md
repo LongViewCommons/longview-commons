@@ -74,7 +74,7 @@ shared drive — whatever your household will actually keep. The act of writing 
 down turns a vague "Mom can preserve" into a resource you can call on and teach
 from.
 
-**Record the endangered skills first.** If the only person who canner, or who
+**Record the endangered skills first.** If the only person who cans, or who
 knows how the old well pump works, is one who might not be around for another
 ten years, that knowledge is the first thing to capture — on paper, on video, or
 by having someone else do it alongside them once.
