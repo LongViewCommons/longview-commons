@@ -79,7 +79,8 @@ step for each — pick the one that fits the area you chose:
   *(Guide: [Community](COMMUNITY.md) · Template: skills inventory)*
 - **Information & data** — Make one backup of the things that matter most
   (photos, documents) onto a drive you physically own. One offline copy beats
-  a thousand sync promises. *(See the [catalog](CATALOG.md), layer 1)*
+  a thousand sync promises. *(Guide: [Information & data](INFORMATION.md) ·
+  See the [catalog](CATALOG.md), layer 1)*
 - **Communication** — Make sure the people who matter have a way to reach you
   that does not die with one app or account. *(See the [catalog](CATALOG.md),
   layer 2)*
@@ -114,9 +115,10 @@ Once you have one step done, you can go as deep as you want:
 
 - The **[catalog](CATALOG.md)** lists verified, open tools for every layer of
   independence — with honest notes on licenses and gaps.
-- The **five guides** ([water](WATER.md), [food](FOOD.md),
-  [repair](REPAIR.md), [energy](ENERGY.md), [community](COMMUNITY.md)) go deep
-  on each household domain, with the safety rules that matter.
+- The **six guides** ([information](INFORMATION.md), [water](WATER.md),
+  [food](FOOD.md), [repair](REPAIR.md), [energy](ENERGY.md),
+  [community](COMMUNITY.md)) go deep on each household domain, with the safety
+  rules that matter.
 - The **[templates](TEMPLATES.md)** turn all of it into printable, fill-in
   worksheets — a plan you can hold.
 - The **[founding statement](FOUNDING-STATEMENT.md)** and

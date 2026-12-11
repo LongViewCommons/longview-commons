@@ -111,6 +111,12 @@ the layers below are easier to protect.
   one box you can own, and it is exactly the kind of thing this commons exists
   to document. Small project (~15 stars) but active and on-thesis.
 
+**The commons' own guide:** the tools above help you *keep* knowledge; for the
+household side — backups, passwords, identity protection, and owning the photos,
+documents, and files you would miss most — see our plain-language
+[Information & Data: Own What You Would Miss Most](INFORMATION.md) guide
+(FTC / IdentityTheft.gov / NIST sourced).
+
 ---
 
 ## 2. Communication

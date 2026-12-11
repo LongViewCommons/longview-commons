@@ -157,9 +157,9 @@ plain-language resources — but the first phase of the work is real and finishe
 - The founding mission and principles are published.
 - The **Practical Independence Assessment** is live: a private, in-browser
   self-check across the nine layers of household independence.
-- The first **practical guides** are written and linked below — water, food,
-  repair, energy, and community & skills — each sourced from public-health and
-  safety authorities and written for ordinary households.
+- The first **practical guides** are written and linked below — information &
+  data, water, food, repair, energy, and community & skills — each sourced from
+  public-health, safety, or standards authorities and written for ordinary households.
 - The **catalog** of verified open tools is assembled, with honest notes on
   licenses and gaps.
 - **Printable household templates** turn the guides into a concrete plan.
@@ -178,6 +178,7 @@ What comes next is the part only a community can do:
 - [Vision](VISION.md)
 - [Practical Independence Assessment](https://longviewcommons.github.io/longview-commons/assessment.html) — interactive self-check: which systems you depend on, which you control, and what to tackle first
 - [Catalog](CATALOG.md) — verified open tools for practical independence, organized by layer, with honest notes on licenses and gaps
+- [Information & Data Guide](INFORMATION.md) — plain-language household guide to keeping the photos, documents, passwords, and files you would miss most alive, accessible, and under your control (FTC / NIST sourced)
 - [Water Guide](WATER.md) — plain-language household guide to storing, filtering, and making water safe (CDC/EPA sourced)
 - [Food Guide](FOOD.md) — plain-language household guide to growing, preserving, and storing your own food safely (USDA / NCHFP / CDC sourced; safety-first canning)
 - [Repair Guide](REPAIR.md) — plain-language household guide to basic tools, common repairs, and safety boundaries (CPSC sourced, links to iFixit)
