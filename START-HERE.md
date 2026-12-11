@@ -82,8 +82,8 @@ step for each — pick the one that fits the area you chose:
   a thousand sync promises. *(Guide: [Information & data](INFORMATION.md) ·
   See the [catalog](CATALOG.md), layer 1)*
 - **Communication** — Make sure the people who matter have a way to reach you
-  that does not die with one app or account. *(See the [catalog](CATALOG.md),
-  layer 2)*
+  that does not die with one app or account. *(Guide: [Communication](COMMUNICATION.md) ·
+  See the [catalog](CATALOG.md), layer 2)*
 - **Money & banking** — Know the one phone number that can actually unlock your
   account, and keep a small cash reserve at home. *(See the [catalog](CATALOG.md),
   layer 3)*
@@ -115,10 +115,10 @@ Once you have one step done, you can go as deep as you want:
 
 - The **[catalog](CATALOG.md)** lists verified, open tools for every layer of
   independence — with honest notes on licenses and gaps.
-- The **six guides** ([information](INFORMATION.md), [water](WATER.md),
-  [food](FOOD.md), [repair](REPAIR.md), [energy](ENERGY.md),
-  [community](COMMUNITY.md)) go deep on each household domain, with the safety
-  rules that matter.
+- The **seven guides** ([information](INFORMATION.md),
+  [communication](COMMUNICATION.md), [water](WATER.md), [food](FOOD.md),
+  [repair](REPAIR.md), [energy](ENERGY.md), [community](COMMUNITY.md)) go deep
+  on each household domain, with the safety rules that matter.
 - The **[templates](TEMPLATES.md)** turn all of it into printable, fill-in
   worksheets — a plan you can hold.
 - The **[founding statement](FOUNDING-STATEMENT.md)** and

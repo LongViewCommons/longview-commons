@@ -138,6 +138,12 @@ documents, and files you would miss most — see our plain-language
 - **License:** MIT — *curate & improve upstream.*
 - **Worth it:** Yes, for hardware-minded readers (~800 stars, active).
 
+**The commons' own guide:** the tools above are for reaching people when the
+networks are down; for the household side — a family communication plan, an
+out-of-area contact, contact identity you own, and backup paths — see our
+plain-language [Communication: Stay Reachable When It Matters](COMMUNICATION.md)
+guide (FEMA Ready.gov sourced).
+
 ---
 
 ## 3. Money & banking
