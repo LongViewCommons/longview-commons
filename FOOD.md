@@ -99,7 +99,10 @@ present.
 
 You do not need a farm. A few productive beds, or even containers on a patio,
 will supply a household with a meaningful share of fresh food — and growing is
-a skill that compounds (see the [community & skills guide](COMMUNITY.md)).
+a skill that compounds (see the [community & skills guide](COMMUNITY.md)). If
+growing food makes you want more ground — a real yard, a plot, a piece of land —
+that is the shelter-and-land layer, and the [shelter guide](SHELTER.md) walks
+through the honest path toward it.
 
 - **Start small and honest.** A large garden you abandon by July grows nothing.
   Start with what you will actually tend, and expand a little each season.
