@@ -47,7 +47,7 @@ asks this directly, and it is worth answering plainly:
   limits (and your rights) matters.
 - **What would it actually take to live somewhere you could call yours?** Not
   a dream — a real estimate. Down payment, income requirement, what land costs
-  nearby, what you would give up. A honest number is more useful than a vague
+  nearby, what you would give up. An honest number is more useful than a vague
   hope.
 
 Most people have never written any of this down. Writing it down is the first
@@ -121,8 +121,8 @@ internet often is not:
 
 - **Land and housing cost real money, and usually more than one income.** The
   path is rarely a single purchase; it is often renting in a cheaper place,
-  building income, or starting very small (a lot garden, a single raised bed,
-  a shared plot) before anything bigger.
+  building income, or starting very small (a container garden, a single raised
+  bed, a shared plot) before anything bigger.
 - **It takes years, not weekends.** Skills, savings, and systems compound
   slowly. The households that get there are usually the ones that started with
   one step — a garden, a repair skill, a savings buffer — and kept going.
