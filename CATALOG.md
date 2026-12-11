@@ -230,8 +230,11 @@ are tracking them as places to build or adopt, not pretending they are covered.
   [Water: Storage, Filtration, and Making It Safe](WATER.md) guide — and we are
   still glad to adopt or recommend a good open tool if one exists.
 - **Repair (7)** — the big resource (iFixit) is licensed **non-commercial**, so
-  we can link to it but not fold it into the commons. Open repair-manual efforts
-  are worth watching.
+  we can link to it but not fold it into the commons — which is exactly why the
+  commons needs its own. We have started filling this gap ourselves — see our
+  plain-language [Repair: Fix It Yourself, and Know When to Call a Pro](REPAIR.md)
+  guide. If you know a strong open repair-manual effort, we are glad to adopt or
+  recommend it.
 - **Community & skills (9)** — the hardest to tool-ify; this is where
   relationships and documented local knowledge matter more than apps.
 
