@@ -176,8 +176,8 @@ https://longviewcommons.discourse.group/invites/HpbW4emun2
 
 ## License
 
-A license has not yet been selected.
+All text and documentation in this repository is licensed under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0)](LICENSE.md).
 
-Until a license is added, normal copyright protections apply. Please do not redistribute, modify, or republish this repository's contents without permission.
+You may share and adapt this material for any non-commercial purpose, as long as you credit Longview Commons, link to the license, indicate changes, and license your contributions under the same terms. See [LICENSE.md](LICENSE.md) for the full terms.
 
-An appropriate open license will be selected before accepting substantial public contributions.
+Software published by this project will carry its own license, chosen when the code is added.
