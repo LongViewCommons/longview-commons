@@ -206,6 +206,52 @@ actually eat. Canning safety rules are not optional — see the
 
 ---
 
+## 7. Energy Audit & Bill Tracker
+
+*From the [energy guide](ENERGY.md). The cheapest energy is the one you don't
+use — but you have to see where it goes first. Track the bill, audit the waste,
+pick your top three.*
+
+**Bill tracker** (fill in one row per month — your utility's online history has
+these):
+
+| Month | kWh used | $ total | $/kWh (approx) | Notes (why did it change?) |
+|---|---|---|---|---|
+| ________ | ________ | ________ | ________ | ________________________ |
+| ________ | ________ | ________ | ________ | ________________________ |
+| ________ | ________ | ________ | ________ | ________________________ |
+| ________ | ________ | ________ | ________ | ________________________ |
+| ________ | ________ | ________ | ________ | ________________________ |
+| ________ | ________ | ________ | ________ | ________________________ |
+
+**Baseline:** which months spike, and why? (Usually heating or cooling.)
+________________________________________________
+
+**Energy waste audit** — check what's true in your home:
+
+- [ ] Heating/cooling is the biggest share, and the house has visible air leaks
+      (drafts around doors/windows)
+- [ ] Some lighting is still incandescent/halogen (easy LED swap)
+- [ ] Electronics glow, blink, or "keep time" around the clock (standby drain)
+- [ ] An old, inefficient major appliance is in regular use
+- [ ] Water is heated by an old or badly set water heater
+- [ ] Windows/doors are drafty; attic or walls are under-insulated
+
+**Your top three energy wastes to fix** (biggest, cheapest first — see the
+[energy guide](ENERGY.md), section 2):
+
+1. _______________________________________________
+2. _______________________________________________
+3. _______________________________________________
+
+**Measuring with a monitor (optional):** if you want to see your home's actual
+usage instead of guessing, the open [OpenEnergyMonitor](https://openenergymonitor.org)
+hardware (CC BY-SA) clips onto your panel's wires non-invasively — see the
+[energy guide](ENERGY.md), section 3. Anything *inside* the panel is a licensed
+electrician's job.
+
+---
+
 ## License and how to improve these
 
 These templates are licensed under the

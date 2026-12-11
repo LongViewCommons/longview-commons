@@ -212,6 +212,9 @@ correct it, and improve it.
 
 ---
 
+*Put it into practice:* the [Household Independence Templates](TEMPLATES.md)
+include an **energy audit & bill tracker** for this guide.
+
 ## Attribution and license
 
 This guide is licensed under the
