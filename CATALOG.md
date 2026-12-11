@@ -241,7 +241,11 @@ are tracking them as places to build or adopt, not pretending they are covered.
   guide. If you know a strong open repair-manual effort, we are glad to adopt or
   recommend it.
 - **Community & skills (9)** — the hardest to tool-ify; this is where
-  relationships and documented local knowledge matter more than apps.
+  relationships and documented local knowledge matter more than apps. The commons
+  has started here too — see our plain-language
+  [Community & Skills](COMMUNITY.md) guide on household skills, neighbor
+  relationships, and the sharing models (repair cafés, tool libraries, time
+  banks) that turn them into infrastructure.
 
 A note on the shelter/land entry above: Open Source Ecology's website content
 is already CC BY-SA 4.0, but their GitHub machine-design repositories lack a
