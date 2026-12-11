@@ -165,6 +165,7 @@ Current priorities:
 - [Founding Statement](FOUNDING-STATEMENT.md)
 - [Vision](VISION.md)
 - [Practical Independence Assessment](https://longviewcommons.github.io/longview-commons/assessment.html) — interactive self-check: which systems you depend on, which you control, and what to tackle first
+- [Catalog](CATALOG.md) — verified open tools for practical independence, organized by layer, with honest notes on licenses and gaps
 - [First Public Question](FIRST-QUESTION.md)
 - [Contributing](CONTRIBUTING.md)
 - [Privacy](PRIVACY.md)

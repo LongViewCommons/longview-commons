@@ -1,0 +1,199 @@
+# Longview Commons Catalog
+
+> A curated catalog of open tools and resources for practical independence —
+> things you can own, run, repair, and share. Each entry says plainly what it
+> does, what its license means for you, and whether we can build on it or only
+> point you to it.
+
+**Status: seed edition.** This catalog is newly started. It is honest about its
+own gaps: some areas of independence have strong open tools today, others do
+not yet. We would rather mark a gap than pad the list with something we have
+not verified.
+
+---
+
+## How to read an entry
+
+Every entry answers three questions:
+
+1. **What is it?** — a plain description, no jargon.
+2. **What license?** — and what that license means in practice:
+   - **Absorbable** — free to use, modify, and share under the same open terms
+     (CC BY-SA or public domain). Longview Commons can build on this directly.
+   - **Curate & improve upstream** — open source (MIT, GPL, etc.). You can use,
+     study, modify, and share it freely, but improvements flow back to the
+     original project. We recommend and verify it; we don't relicense it.
+   - **Link only** — free to use but under terms that restrict sharing or
+     commerce (e.g. non-commercial). We can point you to it, but cannot fold
+     it into the commons.
+3. **Is it worth your time?** — an honest note, including when something is
+   stalled, early, or only as good as its last update.
+
+We verified every link and license in this seed edition against the project's
+own repository on the day of writing. Star counts are a rough signal of
+attention, not quality.
+
+---
+
+## Foundation: running your own digital life
+
+These underpin everything else. If you control your own data and services,
+the layers below are easier to protect.
+
+### YunoHost
+- **What:** An operating system that makes self-hosting your own server simple
+  enough for a normal person — one installer, then manage your apps from a
+  web panel instead of a terminal.
+- **Link:** https://github.com/YunoHost/yunohost
+- **License:** AGPL-3.0 — *curate & improve upstream.* Free to use and modify;
+  it is not something we relicense, but it is exactly the "self-hosting for
+  ordinary people" idea this commons exists around.
+- **Worth it:** Yes, if you want to run your own services without becoming a
+  sysadmin. Actively maintained (~3,000 stars).
+
+### awesome-selfhosted
+- **What:** A massive, actively maintained list of free software you can host
+  on your own server — the map of the self-hosting world.
+- **Link:** https://github.com/awesome-selfhosted/awesome-selfhosted
+- **License:** CC-BY-SA-3.0 — *absorbable.* Same open license family as this
+  project; we can build on it directly.
+- **Worth it:** Yes — it is the single best starting point for "what can I run
+  myself?" (~345,000 stars, updated daily).
+
+---
+
+## 1. Information & data
+
+*Who holds your photos, files, records, and knowledge?*
+
+### awesome-offline-knowledge
+- **What:** A curated list of content, tools, and infrastructure for keeping
+  knowledge accessible without the internet — offline Wikipedia, libraries,
+  archives, and the tools to run them.
+- **Link:** https://github.com/gdamdam/awesome-offline-knowledge
+- **License:** CC0-1.0 (public domain) — *absorbable.* No restrictions at all.
+- **Worth it:** Yes, and it is small enough that we can meaningfully grow it
+  ourselves (~10 stars, but exactly our thesis).
+
+### Kiwix
+- **What:** Offline versions of Wikipedia and other reference content you can
+  run from a drive or a small server — no internet required.
+- **Link:** https://github.com/kiwix/kiwix-android
+- **License:** GPL-3.0 — *curate & improve upstream.*
+- **Worth it:** Yes — the standard for offline knowledge, actively maintained
+  (~1,600 stars).
+
+### offgrid-tools
+- **What:** A self-contained offline environment: local AI chat, offline
+  Wikipedia and content archives, bundled so it runs without a connection.
+- **Link:** https://github.com/psyb0t/offgrid-tools
+- **License:** WTFPL — *curate & improve upstream.* (Public-domain-equivalent;
+  do whatever you want with it.)
+- **Worth it:** Worth a look if you want one bundle that covers offline
+  reference + local AI (~69 stars, smaller project).
+
+### tonalli-oss
+- **What:** An offline-first app for knowledge, maps, notes, and media (Rust +
+  React), for Android and desktop.
+- **Link:** https://github.com/siskomx/tonalli-oss
+- **License:** GPL-3.0 — *curate & improve upstream.*
+- **Worth it:** Early days (~1 star). Promising direction, but verify it fits
+  before relying on it.
+
+---
+
+## 2. Communication
+
+*Can the people who matter reach you if a platform dies?*
+
+### Reticulum MeshChat
+- **What:** Messaging over a mesh network — no cell tower, no internet, no
+  company in the middle. Uses the Reticulum network stack over radio.
+- **Link:** https://github.com/liamcottle/reticulum-meshchat
+- **License:** MIT — *curate & improve upstream.*
+- **Worth it:** Yes, if you want resilient local communication (~1,300 stars,
+  active).
+
+### Haven — MANET IP Mesh Radio
+- **What:** A toolkit for building mesh radio networks so devices can talk
+  without infrastructure.
+- **Link:** https://github.com/buildwithparallel/haven-manet-ip-mesh-radio
+- **License:** MIT — *curate & improve upstream.*
+- **Worth it:** Yes, for hardware-minded readers (~800 stars, active).
+
+---
+
+## 3. Money & banking
+
+*What happens if an account is frozen or an app locks you out?*
+
+### Firefly III
+- **What:** A personal finances manager you run yourself — track accounts,
+  budgets, and categories without handing your data to a bank or a startup.
+- **Link:** https://github.com/firefly-iii/firefly-iii
+- **License:** AGPL-3.0 — *curate & improve upstream.*
+- **Worth it:** Yes — the most complete self-hosted finance tool, very active
+  (~25,000 stars).
+
+### Actual Budget
+- **What:** A fast, offline-first budgeting app you can self-host. Your money
+  data stays on your machine.
+- **Link:** https://github.com/actualbudget/actual
+- **License:** MIT — *curate & improve upstream.*
+- **Worth it:** Yes — popular and actively developed (~30,000 stars).
+
+---
+
+## 4. Food
+
+*How much of what you eat can you grow, store, or preserve yourself?*
+
+### Open Garden Planner
+- **What:** An open-source desktop garden planner — precise 2D plans, a live 3D
+  view, and sun-path tracking.
+- **Link:** https://github.com/cofade/open-garden-planner
+- **License:** GPL-3.0 — *curate & improve upstream.*
+- **Worth it:** Yes, for Windows users who plan beds seriously (active — pushed
+  this week; ~38 stars).
+
+### powerplant
+- **What:** A tool to help plan and optimize a garden or farm layout.
+- **Link:** https://github.com/Ecohackerfarm/powerplant
+- **License:** MIT — *curate & improve upstream.*
+- **Worth it:** **Stalled.** Last update was 2023. Listed for completeness and
+  because its ideas are sound, but do not expect active support (~96 stars).
+
+---
+
+## Gaps — where the open world is still missing tools
+
+Honesty matters more than a full-looking list. These areas of independence do
+not yet have a strong, verified open tool to recommend. We are tracking them as
+places to build or adopt, not pretending they are covered.
+
+- **Energy** — no verified open-source household energy tool yet. (Open
+  hardware energy monitors exist but we have not verified a current, active
+  project worth recommending.)
+- **Water** — nothing verified. Storage, filtration, and backup guidance is
+  mostly scattered or commercial.
+- **Repair** — the big resource (iFixit) is licensed **non-commercial**, so we
+  can link to it but not fold it into the commons. Open repair-manual efforts
+  are worth watching.
+- **Shelter & land** — mostly knowledge and local practice, not software.
+- **Community & skills** — the hardest to tool-ify; this is where relationships
+  and documented local knowledge matter more than apps.
+
+If you know of a good open tool in any of these areas, the Contributing guide
+explains how to add it.
+
+---
+
+## Adding to this catalog
+
+See [CONTRIBUTING.md](CONTRIBUTING.md). In short: a good entry is a real,
+active project with a clear license, verified by whoever submits it, with an
+honest note about whether it is worth your time. We verify licenses before
+accepting an entry — "open" has to mean something.
+
+*Seed edition verified 2026-12-10. Licenses and activity checked against each
+project's repository on that date.*
