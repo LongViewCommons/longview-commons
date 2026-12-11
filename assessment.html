@@ -74,7 +74,7 @@
   a{color:var(--accent)}
   @media print{
     body{background:#fff}
-    .actions,.privacy{display:none}
+    .actions,.privacy,.emailopt{display:none}
     fieldset{break-inside:avoid; border-color:#bbb}
     #results{display:block !important}
     .wrap{max-width:none; padding:0}
@@ -91,8 +91,9 @@
   </header>
 
   <div class="privacy">
-    <b>This tool respects your privacy.</b> It runs entirely in your browser. Nothing you type is sent anywhere,
-    stored, or tracked. You can close this file and it leaves no trace. Print it or keep it — it's yours.
+    <b>This tool respects your privacy.</b> It runs entirely in your browser. Nothing you type is sent,
+    stored, or tracked anywhere unless you choose to send it. You can close this file and it leaves no trace.
+    Print it or keep it — it's yours.
   </div>
 
   <p class="intro">
@@ -138,6 +139,13 @@
     <div class="openres" id="openblock" style="display:none">
       <h3>You said…</h3>
       <div id="openanswers"></div>
+    </div>
+
+    <div class="emailopt">
+      <div class="actions" style="margin:18px 0 8px">
+        <button type="button" class="ghost" id="email">✉️ Email me my results (optional)</button>
+      </div>
+      <p class="note">Completely optional. Clicking opens a draft email in your own email app, addressed to Longview Commons with your results already written in. <b>Nothing is sent until you press send</b> — review, edit, or delete it first. We only ever receive it if you choose to send it.</p>
     </div>
   </div>
 
@@ -310,6 +318,34 @@ document.getElementById("reset").addEventListener("click", () => {
     document.getElementById("results").classList.remove("show");
     window.scrollTo({top:0, behavior:"smooth"});
   }
+});
+
+// ---- Optional: email me my results ----
+// Strictly opt-in. Builds a plain-text summary and opens the visitor's OWN email
+// client via a mailto: link addressed to Longview Commons. Nothing is sent,
+// stored, or transmitted by this page — the visitor must review and press send
+// in their own mail app. No backend, no third party, no data collection.
+document.getElementById("email").addEventListener("click", () => {
+  const lines = [];
+  lines.push("My Practical Independence Assessment results");
+  lines.push("(sent to Longview Commons only because I chose to)");
+  lines.push("");
+  lines.push("Where I stand:");
+  LAYERS.forEach(L => {
+    const v = val(L.id);
+    lines.push(`- ${L.name}: ${v ? CONTROL[v].label : "not answered"}`);
+  });
+  const o1 = document.getElementById("open1").value.trim();
+  const o2 = document.getElementById("open2").value.trim();
+  if (o1) { lines.push(""); lines.push("My biggest vulnerability:"); lines.push(o1); }
+  if (o2) { lines.push(""); lines.push("One thing I could own within a year:"); lines.push(o2); }
+  lines.push("");
+  lines.push("(Take care of each other — Longview Commons)");
+  const subject = "My Practical Independence Assessment results";
+  const href = "mailto:longviewcommons@gmail.com"
+    + "?subject=" + encodeURIComponent(subject)
+    + "&body=" + encodeURIComponent(lines.join("\r\n"));
+  window.location.href = href;
 });
 </script>
 </body>
