@@ -168,6 +168,7 @@ Current priorities:
 - [Catalog](CATALOG.md) — verified open tools for practical independence, organized by layer, with honest notes on licenses and gaps
 - [Water Guide](WATER.md) — plain-language household guide to storing, filtering, and making water safe (CDC/EPA sourced)
 - [Repair Guide](REPAIR.md) — plain-language household guide to basic tools, common repairs, and safety boundaries (CPSC sourced, links to iFixit)
+- [Energy Guide](ENERGY.md) — plain-language household guide to understanding, reducing, and measuring home energy (DOE sourced; builds on OpenEnergyMonitor's open CC BY-SA work)
 - [First Public Question](FIRST-QUESTION.md)
 - [Contributing](CONTRIBUTING.md)
 - [Privacy](PRIVACY.md)

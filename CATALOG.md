@@ -194,6 +194,11 @@ the layers below are easier to protect.
   and properly licensed. The hardware is something the commons can build on
   directly (~280 stars on emonpi).
 
+**The commons' own companion:** we have started building the household layer that
+complements OEM — a plain-language guide to understanding, reducing, and safely
+generating home energy, built on OEM's open CC BY-SA work. See
+[Energy: Use Less, Depend Less, and Measure What You Can](ENERGY.md).
+
 ---
 
 ## 8. Shelter & land
