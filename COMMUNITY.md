@@ -34,8 +34,8 @@ Think of it this way: your household's skills and your neighborhood's
 relationships are a utility you all share, and it is the one utility that gets
 *stronger* the more you use it.
 
-- **Skills compound.** A person who can fix a bike, canner, or sew a button makes
-  everyone around them more self-sufficient. Teach it once, and it survives you.
+- **Skills compound.** A person who can fix a bike, can food, or sew a button
+  makes everyone around them more self-sufficient. Teach it once, and it survives you.
 - **Relationships are backup systems.** The grid can fail, a store can run dry,
   a bank can freeze an account — but a neighbor who lends a ladder, watches a
   kid, or knows how to shut off the water is a resilience plan no subscription
