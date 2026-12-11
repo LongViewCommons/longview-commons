@@ -163,6 +163,7 @@ Current priorities:
 ## Project Documents
 
 - [Founding Statement](FOUNDING-STATEMENT.md)
+- [Vision](VISION.md)
 - [First Public Question](FIRST-QUESTION.md)
 - [Contributing](CONTRIBUTING.md)
 - [Privacy](PRIVACY.md)
