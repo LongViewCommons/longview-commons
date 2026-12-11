@@ -190,9 +190,12 @@ What comes next is the part only a community can do:
 
 ## Contact
 
+The reliable way to reach the project right now is email:
+
 Email: `longviewcommons@gmail.com`
-Discourse Group: 'longviewcommons.discourse.group'
-https://longviewcommons.discourse.group/invites/HpbW4emun2
+
+A community forum (Discourse) is planned but not set up yet, so there is nothing
+to join there at the moment. When it goes live, this page will be updated.
 
 ## License
 
