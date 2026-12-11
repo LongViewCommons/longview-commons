@@ -165,6 +165,12 @@ guide (FEMA Ready.gov sourced).
 - **License:** MIT — *curate & improve upstream.*
 - **Worth it:** Yes — popular and actively developed (~30,000 stars).
 
+**The commons' own guide:** the tools above help you *own* your financial data;
+for the household side — keeping access to your money when an account or app
+fails, a cash buffer, and not keeping everything in one place — see our
+plain-language [Money & Banking: Stay Accessible When It Matters Most](MONEY.md)
+guide (FEMA financial-preparedness sourced; resilience, not investment advice).
+
 ---
 
 ## 4. Food

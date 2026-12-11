@@ -158,9 +158,9 @@ plain-language resources — but the first phase of the work is real and finishe
 - The **Practical Independence Assessment** is live: a private, in-browser
   self-check across the nine layers of household independence.
 - The first **practical guides** are written and linked below — information &
-  data, communication, water, food, repair, energy, and community & skills —
-  each sourced from public-health, safety, or standards authorities and written
-  for ordinary households.
+  data, communication, money & banking, water, food, repair, energy, and
+  community & skills — each sourced from public-health, safety, or standards
+  authorities and written for ordinary households.
 - The **catalog** of verified open tools is assembled, with honest notes on
   licenses and gaps.
 - **Printable household templates** turn the guides into a concrete plan.
@@ -181,6 +181,7 @@ What comes next is the part only a community can do:
 - [Catalog](CATALOG.md) — verified open tools for practical independence, organized by layer, with honest notes on licenses and gaps
 - [Information & Data Guide](INFORMATION.md) — plain-language household guide to keeping the photos, documents, passwords, and files you would miss most alive, accessible, and under your control (FTC / NIST sourced)
 - [Communication Guide](COMMUNICATION.md) — plain-language household guide to staying reachable when it matters: family communication plans, contact identity you own, backup paths, and local/mesh options when the networks go down (FEMA Ready.gov sourced)
+- [Money & Banking Guide](MONEY.md) — plain-language household guide to keeping access to your money when an account, app, or bank fails: a cash buffer, not keeping everything in one place, identity protection, and tools to own your financial data (FEMA financial-preparedness sourced; resilience, not investment advice)
 - [Water Guide](WATER.md) — plain-language household guide to storing, filtering, and making water safe (CDC/EPA sourced)
 - [Food Guide](FOOD.md) — plain-language household guide to growing, preserving, and storing your own food safely (USDA / NCHFP / CDC sourced; safety-first canning)
 - [Repair Guide](REPAIR.md) — plain-language household guide to basic tools, common repairs, and safety boundaries (CPSC sourced, links to iFixit)
