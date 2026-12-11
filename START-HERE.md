@@ -87,6 +87,10 @@ step for each — pick the one that fits the area you chose:
 - **Money & banking** — Know the one phone number that can actually unlock your
   account, and keep a small cash reserve at home. *(Guide: [Money & banking](MONEY.md) ·
   See the [catalog](CATALOG.md), layer 3)*
+- **Shelter & land** — Write down where you stand: do you own or rent, what do
+  you actually control, and what would the next step toward more control cost?
+  Then do one task from the home-maintenance schedule this month. *(Guide:
+  [Shelter & land](SHELTER.md) · See the [catalog](CATALOG.md), layer 8)*
 
 Notice that most of these cost almost nothing and take an afternoon. That is
 not an accident. Independence is mostly *knowledge and habits*, not purchases.
@@ -115,9 +119,9 @@ Once you have one step done, you can go as deep as you want:
 
 - The **[catalog](CATALOG.md)** lists verified, open tools for every layer of
   independence — with honest notes on licenses and gaps.
-- The **eight guides** ([information](INFORMATION.md),
-  [communication](COMMUNICATION.md), [money](MONEY.md), [water](WATER.md),
-  [food](FOOD.md), [repair](REPAIR.md), [energy](ENERGY.md),
+- The **nine guides** ([information](INFORMATION.md),
+  [communication](COMMUNICATION.md), [money](MONEY.md), [shelter](SHELTER.md),
+  [water](WATER.md), [food](FOOD.md), [repair](REPAIR.md), [energy](ENERGY.md),
   [community](COMMUNITY.md)) go deep on each household domain, with the safety
   rules that matter.
 - The **[templates](TEMPLATES.md)** turn all of it into printable, fill-in

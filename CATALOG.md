@@ -244,6 +244,12 @@ generating home energy, built on OEM's open CC BY-SA work. See
   active (pushed this week, ~163 stars). The ideas are sound; formalizing the
   license on the design repos is the missing piece.
 
+**The commons' own guide:** the tool above is for the homestead endgame; for
+the household side — knowing what you control in your housing, being ready if
+your situation changes, and the honest path toward land — see our plain-language
+[Shelter & Land: The Place You Live Is a Layer of Independence Too](SHELTER.md)
+guide.
+
 ---
 
 ## Gaps — where the open world is still missing tools
