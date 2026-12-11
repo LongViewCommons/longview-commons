@@ -109,7 +109,9 @@ minimum, 2 weeks if you can. Rotate every 6 months.*
 | ____________ | ______ | ________ | ________ | ________ | ________ |
 | ____________ | ______ | ________ | ________ | ________ | ________ |
 
-**Total stored:** ____ gallons   **Target:** ____ gallons   **Shortfall:** ____
+- **Total stored:** ____ gallons
+- **Target:** ____ gallons
+- **Shortfall:** ____
 
 - Main water shut-off valve location: ______________________________
 - Water purification on hand? (bleach / tablets / filter) ______________
