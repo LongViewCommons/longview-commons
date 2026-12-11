@@ -1,3 +1,9 @@
+---
+layout: default
+title: License
+permalink: /license/
+---
+
 # License
 
 Copyright 2026 Longview Commons contributors
