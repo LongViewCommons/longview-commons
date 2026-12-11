@@ -73,7 +73,7 @@ step for each — pick the one that fits the area you chose:
   *(Guide: [Repair](REPAIR.md) · Template: maintenance schedule)*
 - **Energy** — Look at one month of your electric bill and find out where the
   money actually goes. Then switch a few bulbs to LED — the cheapest real win
-  there is. *(Guide: [Energy](ENERGY.md) · Template: household independence plan)*
+  there is. *(Guide: [Energy](ENERGY.md) · Template: energy audit & bill tracker)*
 - **Community & skills** — Learn the names of two neighbors. Write down one
   skill someone in your household has that has never been written down.
   *(Guide: [Community](COMMUNITY.md) · Template: skills inventory)*
