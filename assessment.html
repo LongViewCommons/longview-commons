@@ -161,6 +161,7 @@
 // Each layer: name, plain description, a concrete first step keyed to control level,
 // and a link to the matching section of the Longview Commons catalog.
 const CATALOG_BASE = "https://github.com/LongViewCommons/longview-commons/blob/main/CATALOG.md";
+const GUIDE_BASE = "https://longviewcommons.github.io/longview-commons/";
 const LAYERS = [
   {id:"info", name:"Information & data", catalog:CATALOG_BASE+"#1-information--data",
    desc:"Your photos, files, records, and the knowledge your household runs on. Who holds them?",
@@ -177,22 +178,22 @@ const LAYERS = [
    steps:{own:"You control this. Know how you'd move or access your money without a single app or card.",
           rent:"You're renting this. Keep a small cash reserve and know the one phone number that can actually unlock your account.",
           dep:"You depend on someone else for access to money. Put a plan in place: a second account, trusted people who can help, cash on hand."}},
-  {id:"food", name:"Food", catalog:CATALOG_BASE+"#4-food",
+  {id:"food", name:"Food", catalog:CATALOG_BASE+"#4-food", guide:GUIDE_BASE+"FOOD.html",
    desc:"How much of what you eat you grow, store, or preserve yourself versus buy fully prepared.",
    steps:{own:"You control a good part of this. Document what works — seed saving, preservation — so next season is easier.",
           rent:"You're renting this. Pick one meal your household could grow or preserve itself within a month and start there.",
           dep:"You depend entirely on supply chains for this. Learn to store one staple, and know where your nearest food source is if shelves empty."}},
-  {id:"energy", name:"Energy", catalog:CATALOG_BASE+"#5-energy",
+  {id:"energy", name:"Energy", catalog:CATALOG_BASE+"#5-energy", guide:GUIDE_BASE+"ENERGY.html",
    desc:"Your power source, any backup, and whether you could generate or store some yourself.",
    steps:{own:"You control this. Keep the system maintained and know how to isolate it safely in an outage.",
           rent:"You're renting this. Know what powers your essentials in an outage and what you'd replace first.",
           dep:"You depend on the grid completely. Identify your must-run devices (fridge, medical, heat) and the cheapest way to keep them alive for a day."}},
-  {id:"water", name:"Water", catalog:CATALOG_BASE+"#gaps--where-the-open-world-is-still-missing-tools",
+  {id:"water", name:"Water", catalog:CATALOG_BASE+"#gaps--where-the-open-world-is-still-missing-tools", guide:GUIDE_BASE+"WATER.html",
    desc:"Your supply, how you filter or store it, and whether you have a backup if it's cut off.",
    steps:{own:"You control this. Test your filtration and keep stored water rotated.",
           rent:"You're renting this. Make sure you can store and filter drinking water for several days.",
           dep:"You depend on piped water entirely. Keep a few days of stored drinking water and know how to filter what you can't avoid."}},
-  {id:"repair", name:"Tools & repair", catalog:CATALOG_BASE+"#gaps--where-the-open-world-is-still-missing-tools",
+  {id:"repair", name:"Tools & repair", catalog:CATALOG_BASE+"#gaps--where-the-open-world-is-still-missing-tools", guide:GUIDE_BASE+"REPAIR.html",
    desc:"Whether you can fix what you own, and whether you have the tools and skills to do it.",
    steps:{own:"You control this. Keep fixing things — a repaired object is independence you can hold.",
           rent:"You're renting this. Pick one broken thing and actually fix it, or learn the skill on it.",
@@ -202,7 +203,7 @@ const LAYERS = [
    steps:{own:"You control this. Know how to maintain and modify it — and what you'd do if you couldn't pay for a year.",
           rent:"You're renting this. Learn the maintenance your home needs, and what your rights are if your landlord changes the terms.",
           dep:"You depend on housing you can't control. Understand what you'd need to live somewhere you could call yours, even a step at a time."}},
-  {id:"community", name:"Community & skills", catalog:CATALOG_BASE+"#gaps--where-the-open-world-is-still-missing-tools",
+  {id:"community", name:"Community & skills", catalog:CATALOG_BASE+"#gaps--where-the-open-world-is-still-missing-tools", guide:GUIDE_BASE+"COMMUNITY.html",
    desc:"Who you can genuinely rely on, who relies on you, and what skills live in your household.",
    steps:{own:"You control this — and that's rarer than it sounds. Keep investing in the relationships and the skills you pass on.",
           rent:"You're partly dependent here. Name two or three people you could really count on, and one skill worth writing down.",
@@ -276,7 +277,7 @@ document.getElementById("build").addEventListener("click", () => {
       d.className = "top";
       d.innerHTML = `<h3>${idx+1}. ${r.L.name} — ${CONTROL[r.v].label.toLowerCase()}</h3>
         <p class="step"><b>First step:</b> ${r.L.steps[r.v]}</p>
-        <p class="catlink"><a href="${r.L.catalog}" target="_blank" rel="noopener">In the catalog: ${r.L.name} →</a></p>`;
+        <p class="catlink"><a href="${r.L.guide || r.L.catalog}" target="_blank" rel="noopener">${r.L.guide ? "Read the guide" : "In the catalog"}: ${r.L.name} →</a></p>`;
       topsDiv.appendChild(d);
     });
   }
