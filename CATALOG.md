@@ -231,8 +231,10 @@ generating home energy, built on OEM's open CC BY-SA work. See
 ## Gaps — where the open world is still missing tools
 
 Honesty matters more than a full-looking list. These areas of independence do
-not yet have a strong, verified, properly licensed open tool to recommend. We
-are tracking them as places to build or adopt, not pretending they are covered.
+not yet have a strong, verified, properly licensed open *external* tool to
+recommend. Rather than pretend they are covered, we have started building the
+commons' own plain-language guides for them (linked under each entry below), and
+we are still glad to adopt or recommend a good open tool if one appears.
 
 - **Water (6)** — no strong external tool verified yet: storage, filtration, and
   backup guidance is mostly scattered or commercial, and the few "water quality"
