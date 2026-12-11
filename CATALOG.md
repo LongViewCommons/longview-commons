@@ -185,14 +185,14 @@ the layers below are easier to protect.
   energy use. emonpi is a Raspberry Pi energy monitor; emonhub links sensors to
   your dashboards. The goal is visibility — you cannot manage what you cannot see.
 - **Link:** https://github.com/openenergymonitor/emonpi
-- **License:** **Mixed / mostly unlicensed.** The flagship library (EmonLib) is
-  AGPL-3.0, but the main emonpi and emonhub repositories carry **no license
-  file**, which legally means "all rights reserved" until that is fixed. Treat
-  as *watch closely* — the work is real and active (pushed this week), but you
-  cannot legally reuse or build on the unlicensed parts yet.
-- **Worth it:** The best open energy-monitoring effort we found, and a candidate
-  for this commons to help license properly. Verify the license situation before
-  depending on it (~280 stars on emonpi).
+- **License:** Fully licensed, though the terms live in each repo's README
+  rather than a separate LICENSE file (so automated license checkers miss it):
+  hardware designs are **CC BY-SA 3.0** — *absorbable*, the same open family as
+  this project; the firmware is **GPL v3** and emonhub is **AGPL** — *curate &
+  improve upstream*.
+- **Worth it:** Yes — the best open energy-monitoring effort we found, active
+  and properly licensed. The hardware is something the commons can build on
+  directly (~280 stars on emonpi).
 
 ---
 
@@ -205,13 +205,15 @@ the layers below are easier to protect.
   "Global Village Construction Set") for the equipment a self-reliant homestead
   needs — tractor, brick press, and more, published as buildable designs.
 - **Link:** https://github.com/OpenSourceEcology/LifeTrac
-- **License:** **No license file.** The designs are published and the project is
-  active (pushed this week, ~163 stars), but without a license the drawings are
-  legally "all rights reserved" — you can study them, but you cannot legally
-  build, modify, or redistribute them until OSE adds one. *Watch closely.*
-- **Worth it:** The most complete open homestead-machinery effort that exists,
-  and a flagship candidate for this commons to help formalize. The ideas are
-  sound; the licensing is the missing piece.
+- **License:** **Partly formalized.** OSE states that all content on its
+  website is **CC BY-SA 4.0** — the same license as this project. But the
+  GitHub machine-design repositories (the actual blueprints and CAD files)
+  carry **no license file**, so those specific artifacts are not yet clearly
+  reusable. *Watch closely* — a candidate for the commons to ask OSE to
+  formalize.
+- **Worth it:** The most complete homestead-machinery effort that exists, and
+  active (pushed this week, ~163 stars). The ideas are sound; formalizing the
+  license on the design repos is the missing piece.
 
 ---
 
@@ -230,12 +232,13 @@ are tracking them as places to build or adopt, not pretending they are covered.
 - **Community & skills (9)** — the hardest to tool-ify; this is where
   relationships and documented local knowledge matter more than apps.
 
-A note on the two "watch closely" entries above (energy, shelter/land): the
-open world *does* have active projects in these areas, but they lack formal
-licenses, which means the commons cannot legally build on them yet. That is
-exactly the situation your product policy describes — *"when nothing open
-exists and the need is great, we organize to build it."* These are the first
-candidates.
+A note on the shelter/land entry above: Open Source Ecology's website content
+is already CC BY-SA 4.0, but their GitHub machine-design repositories lack a
+license file — so the blueprints themselves are not yet clearly reusable. That
+is exactly the situation the commons' product policy describes: *"when nothing
+open exists and the need is great, we organize to build it."* Here the work
+already exists and only the license is missing, so the first organized effort
+is a simple, friendly ask to formalize it.
 
 If you know of a good open tool in any of these areas, the Contributing guide
 explains how to add it.
