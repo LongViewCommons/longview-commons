@@ -3,6 +3,8 @@
 > Building practical independence through open technology, shared knowledge, resilient systems, and long-term stewardship.
 Read the complete [Longview Commons Founding Statement](FOUNDING-STATEMENT.md).
 
+**New to practical independence? [Start here →](START-HERE.md)** — a five-minute, private on-ramp for total beginners.
+
 ## Why This Project Exists
 
 Many of the systems people depend on are built around short-term profit, convenience, growth, and centralized control.
@@ -162,6 +164,7 @@ Current priorities:
 
 ## Project Documents
 
+- [Start Here](START-HERE.md) — the front door: a five-minute on-ramp for beginners (take the assessment, pick one thing, do one small step this week)
 - [Founding Statement](FOUNDING-STATEMENT.md)
 - [Vision](VISION.md)
 - [Practical Independence Assessment](https://longviewcommons.github.io/longview-commons/assessment.html) — interactive self-check: which systems you depend on, which you control, and what to tackle first
