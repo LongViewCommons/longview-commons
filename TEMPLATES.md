@@ -369,6 +369,40 @@ not investment advice.*
 
 ---
 
+## 11. Housing Situation & Resilience Sheet
+
+*From the [shelter guide](SHELTER.md). Fill this in once and keep it with your
+important documents. It turns "where do I stand?" from a vague worry into a
+written plan.*
+
+**Where you stand:**
+
+- Own / rent / other: ________
+- What you can change about the place without asking anyone: ____________________
+- Your lease or mortgage ends / pays off (roughly): ________
+
+**If your housing situation changed (job loss, rent hike, illness, a sale):**
+
+- First step you would take: ______________________________
+- A fallback place to stay, if this home were unlivable: ____________________
+- Does your fallback person know the plan? Y / N
+
+**The next step toward more control (a real estimate, not a dream):**
+
+- What it would be (buy, move, a plot, a garden): ________________
+- What it would actually cost or require: ____________________
+- When you would look at it seriously: ________
+
+**Home basics you should know cold** (from the maintenance schedule and
+emergency card templates above):
+
+- Main water shut-off: ________   Electrical panel: ________   Gas shut-off: ________
+- The one maintenance task you will do this month: ____________________
+
+**Last reviewed:** ________
+
+---
+
 ## License and how to improve these
 
 These templates are licensed under the

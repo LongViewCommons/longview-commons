@@ -52,7 +52,8 @@ asks this directly, and it is worth answering plainly:
 
 Most people have never written any of this down. Writing it down is the first
 step, because it turns a vague anxiety into a list of things you can actually
-act on.
+act on. The [housing situation & resilience sheet](TEMPLATES.md) is a fill-in
+sheet that walks you through exactly this.
 
 ---
 
