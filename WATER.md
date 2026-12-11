@@ -255,7 +255,9 @@ of an open commons.
 ---
 
 *Put it into practice:* the [Household Independence Templates](TEMPLATES.md)
-include a fill-in **water storage & rotation log** for this guide.
+include a fill-in **water storage & rotation log** for this guide. For plumbing
+leaks and water-heater fixes, see the [repair guide](REPAIR.md); for the water
+your garden and kitchen need, see the [food guide](FOOD.md).
 
 ## License and how to improve this
 

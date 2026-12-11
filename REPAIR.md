@@ -251,7 +251,9 @@ point of an open commons.
 
 *Put it into practice:* the [Household Independence Templates](TEMPLATES.md)
 include a **home maintenance schedule** and an **emergency shut-off card** for
-this guide.
+this guide. For your home's energy systems and electrical-safety context, see
+the [energy guide](ENERGY.md); for water shut-offs and leaks, see the
+[water guide](WATER.md).
 
 ## License and how to improve this
 
