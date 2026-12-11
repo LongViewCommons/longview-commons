@@ -52,12 +52,12 @@ Contributors should:
 
 ## Public Contributions
 
-All text and documentation in this repository is licensed under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0)](LICENSE.md).
+All text and documentation in this repository is licensed under the [Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)](LICENSE.md).
 
 By submitting a contribution, you agree that:
 
 * You have the right to submit it and grant these permissions
-* Your contribution will be licensed under CC BY-NC-SA 4.0
+* Your contribution will be licensed under CC BY-SA 4.0
 * You allow the project to share and adapt it under the same terms
 
 Software you contribute will be discussed individually, because code requires a different license than text.
