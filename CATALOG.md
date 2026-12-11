@@ -100,6 +100,17 @@ the layers below are easier to protect.
 - **Worth it:** Early days (~1 star). Promising direction, but verify it fits
   before relying on it.
 
+### PrepperPi
+- **What:** A plug-and-play offline "survival computer" — a single-board computer
+  that hosts its own Wi-Fi network and serves Wikipedia, maps, medical references,
+  repair guides, and survival literature with no internet required.
+- **Link:** https://github.com/jmarler/prepperpi
+- **License:** MIT-0 — *absorbable.* (MIT-0 is public-domain-equivalent: no
+  restrictions at all.)
+- **Worth it:** Yes — it bundles much of this catalog's "information" layer into
+  one box you can own, and it is exactly the kind of thing this commons exists
+  to document. Small project (~15 stars) but active and on-thesis.
+
 ---
 
 ## 2. Communication
@@ -165,23 +176,66 @@ the layers below are easier to protect.
 
 ---
 
+## 5. Energy
+
+*What powers your essentials in an outage, and could you generate or store some yourself?*
+
+### OpenEnergyMonitor (emonpi / emonhub)
+- **What:** Open hardware and software to monitor and understand your home's
+  energy use. emonpi is a Raspberry Pi energy monitor; emonhub links sensors to
+  your dashboards. The goal is visibility — you cannot manage what you cannot see.
+- **Link:** https://github.com/openenergymonitor/emonpi
+- **License:** **Mixed / mostly unlicensed.** The flagship library (EmonLib) is
+  AGPL-3.0, but the main emonpi and emonhub repositories carry **no license
+  file**, which legally means "all rights reserved" until that is fixed. Treat
+  as *watch closely* — the work is real and active (pushed this week), but you
+  cannot legally reuse or build on the unlicensed parts yet.
+- **Worth it:** The best open energy-monitoring effort we found, and a candidate
+  for this commons to help license properly. Verify the license situation before
+  depending on it (~280 stars on emonpi).
+
+---
+
+## 8. Shelter & land
+
+*Can you maintain, modify, and survive in the place you live — and build the tools around it?*
+
+### Open Source Ecology — LifeTrac
+- **What:** An open, skidded tractor and a family of machine designs (the
+  "Global Village Construction Set") for the equipment a self-reliant homestead
+  needs — tractor, brick press, and more, published as buildable designs.
+- **Link:** https://github.com/OpenSourceEcology/LifeTrac
+- **License:** **No license file.** The designs are published and the project is
+  active (pushed this week, ~163 stars), but without a license the drawings are
+  legally "all rights reserved" — you can study them, but you cannot legally
+  build, modify, or redistribute them until OSE adds one. *Watch closely.*
+- **Worth it:** The most complete open homestead-machinery effort that exists,
+  and a flagship candidate for this commons to help formalize. The ideas are
+  sound; the licensing is the missing piece.
+
+---
+
 ## Gaps — where the open world is still missing tools
 
 Honesty matters more than a full-looking list. These areas of independence do
-not yet have a strong, verified open tool to recommend. We are tracking them as
-places to build or adopt, not pretending they are covered.
+not yet have a strong, verified, properly licensed open tool to recommend. We
+are tracking them as places to build or adopt, not pretending they are covered.
 
-- **Energy** — no verified open-source household energy tool yet. (Open
-  hardware energy monitors exist but we have not verified a current, active
-  project worth recommending.)
-- **Water** — nothing verified. Storage, filtration, and backup guidance is
-  mostly scattered or commercial.
-- **Repair** — the big resource (iFixit) is licensed **non-commercial**, so we
-  can link to it but not fold it into the commons. Open repair-manual efforts
+- **Water (6)** — nothing verified. Storage, filtration, and backup guidance is
+  mostly scattered or commercial. The few "water quality" repos we found are
+  student or demo projects, not household tools.
+- **Repair (7)** — the big resource (iFixit) is licensed **non-commercial**, so
+  we can link to it but not fold it into the commons. Open repair-manual efforts
   are worth watching.
-- **Shelter & land** — mostly knowledge and local practice, not software.
-- **Community & skills** — the hardest to tool-ify; this is where relationships
-  and documented local knowledge matter more than apps.
+- **Community & skills (9)** — the hardest to tool-ify; this is where
+  relationships and documented local knowledge matter more than apps.
+
+A note on the two "watch closely" entries above (energy, shelter/land): the
+open world *does* have active projects in these areas, but they lack formal
+licenses, which means the commons cannot legally build on them yet. That is
+exactly the situation your product policy describes — *"when nothing open
+exists and the need is great, we organize to build it."* These are the first
+candidates.
 
 If you know of a good open tool in any of these areas, the Contributing guide
 explains how to add it.
